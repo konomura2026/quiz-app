@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f2f4f7;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  color: #333;
+}
+
+.quiz-container {
+  width: 100%;
+  max-width: 480px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  padding: 32px 28px;
+  margin: 16px;
+}
+
+.app-title {
+  text-align: center;
+  font-size: 24px;
+  margin: 0 0 24px;
+  color: #2b6cb0;
+}
+
+.progress {
+  text-align: right;
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.question-text {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.6;
+  margin: 0 0 20px;
+  min-height: 3em;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.choice-btn {
+  padding: 12px 16px;
+  font-size: 15px;
+  text-align: left;
+  border: 2px solid #90caf9;
+  border-radius: 8px;
+  background-color: #f0f7ff;
+  color: #1a4971;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.choice-btn:hover:not(:disabled) {
+  border-color: #2b6cb0;
+  background-color: #dceaff;
+}
+
+.choice-btn:disabled {
+  cursor: default;
+}
+
+.choice-btn.correct {
+  border-color: #38a169;
+  background-color: #e9f9ef;
+  color: #1e7a3d;
+  font-weight: bold;
+}
+
+.choice-btn.incorrect {
+  border-color: #e53e3e;
+  background-color: #fdecec;
+  color: #c53030;
+  font-weight: bold;
+}
+
+.feedback {
+  min-height: 1.5em;
+  font-size: 15px;
+  font-weight: bold;
+  margin: 0 0 16px;
+}
+
+.feedback.correct {
+  color: #1e7a3d;
+}
+
+.feedback.incorrect {
+  color: #c53030;
+}
+
+.next-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #2b6cb0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.next-btn:hover:not(:disabled) {
+  background-color: #235a92;
+}
+
+.next-btn:disabled {
+  background-color: #b9c6d4;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none;
+}
+
+.result-text {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 12px;
+}
+
+.score-text {
+  text-align: center;
+  font-size: 22px;
+  color: #2b6cb0;
+  font-weight: bold;
+  margin: 0 0 24px;
+}
